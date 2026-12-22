@@ -1,38 +1,25 @@
 {
   "queue": "45.1",
-  "updatedOn": "2026-12-21T18:45:01+00:00",
-  "ageHours": 21.9,
+  "updatedOn": "2026-12-22T21:41:49+00:00",
+  "ageHours": 0.2,
   "stale": false,
   "today": {
     "date": "2026-12-22T00:00:00+02:00",
-    "status": "ScheduleApplies",
-    "statusUk": "графік діє",
-    "outages": [
-      {
-        "from": "00:00",
-        "to": "02:00"
-      },
-      {
-        "from": "08:30",
-        "to": "15:00"
-      },
-      {
-        "from": "18:30",
-        "to": "24:00"
-      }
-    ],
+    "status": "EmergencyShutdowns",
+    "statusUk": "аварійні відключення, графік не діє",
+    "outages": [],
     "possible": [],
-    "summary": "Без світла: 00:00–02:00, 08:30–15:00, 18:30–24:00"
+    "summary": "аварійні відключення, графік не діє"
   },
   "tomorrow": {
     "date": "2026-12-23T00:00:00+02:00",
-    "status": "WaitingForSchedule",
-    "statusUk": "графік ще не опублікований",
+    "status": "EmergencyShutdowns",
+    "statusUk": "аварійні відключення, графік не діє",
     "outages": [],
     "possible": [],
-    "summary": "графік ще не опублікований"
+    "summary": "аварійні відключення, графік не діє"
   },
   "source": "yasno app.yasno.ua (unofficial), region 25 / dso 902",
-  "fetchedAt": "2026-12-22T16:40:18.868Z",
-  "checkedAt": "2026-12-22T16:40:18Z"
+  "fetchedAt": "2026-12-22T21:54:08.409Z",
+  "checkedAt": "2026-12-22T21:54:08Z"
 }
