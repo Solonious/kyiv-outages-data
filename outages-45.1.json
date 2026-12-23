@@ -1,17 +1,9 @@
 {
   "queue": "45.1",
   "updatedOn": "2026-12-22T21:41:49+00:00",
-  "ageHours": 19.5,
-  "stale": false,
+  "ageHours": 25.2,
+  "stale": true,
   "today": {
-    "date": "2026-12-23T00:00:00+02:00",
-    "status": "EmergencyShutdowns",
-    "statusUk": "аварійні відключення, графік не діє",
-    "outages": [],
-    "possible": [],
-    "summary": "аварійні відключення, графік не діє"
-  },
-  "tomorrow": {
     "date": "2026-12-24T00:00:00+02:00",
     "status": "EmergencyShutdowns",
     "statusUk": "аварійні відключення, графік не діє",
@@ -19,7 +11,15 @@
     "possible": [],
     "summary": "аварійні відключення, графік не діє"
   },
+  "tomorrow": {
+    "date": "2026-12-25T00:00:00+02:00",
+    "status": "EmergencyShutdowns",
+    "statusUk": "аварійні відключення, графік не діє",
+    "outages": [],
+    "possible": [],
+    "summary": "аварійні відключення, графік не діє"
+  },
   "source": "yasno app.yasno.ua (unofficial), region 25 / dso 902",
-  "fetchedAt": "2026-12-23T17:12:30.817Z",
-  "checkedAt": "2026-12-23T17:12:30Z"
+  "fetchedAt": "2026-12-23T22:51:08.639Z",
+  "checkedAt": "2026-12-23T22:51:08Z"
 }
