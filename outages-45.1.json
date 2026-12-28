@@ -1,7 +1,7 @@
 {
   "queue": "45.1",
   "updatedOn": "2026-12-28T06:46:23+00:00",
-  "ageHours": 1.2,
+  "ageHours": 12.2,
   "stale": false,
   "today": {
     "date": "2026-12-28T00:00:00+02:00",
@@ -20,6 +20,6 @@
     "summary": "аварійні відключення, графік не діє"
   },
   "source": "yasno app.yasno.ua (unofficial), region 25 / dso 902",
-  "fetchedAt": "2026-12-28T07:59:31.726Z",
-  "checkedAt": "2026-12-28T07:59:31Z"
+  "fetchedAt": "2026-12-28T18:55:56.847Z",
+  "checkedAt": "2026-12-28T18:55:56Z"
 }
