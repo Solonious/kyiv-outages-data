@@ -1,7 +1,7 @@
 {
   "queue": "45.1",
   "updatedOn": "2027-01-01T23:00:01+00:00",
-  "ageHours": 0.5,
+  "ageHours": 6.9,
   "stale": false,
   "today": {
     "date": "2027-01-02T00:00:00+02:00",
@@ -29,6 +29,6 @@
     "summary": "графік ще не опублікований"
   },
   "source": "yasno app.yasno.ua (unofficial), region 25 / dso 902",
-  "fetchedAt": "2027-01-01T23:30:04.240Z",
-  "checkedAt": "2027-01-01T23:30:04Z"
+  "fetchedAt": "2027-01-02T05:56:46.924Z",
+  "checkedAt": "2027-01-02T05:56:47Z"
 }
